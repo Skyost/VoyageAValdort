@@ -37,17 +37,18 @@ class FindXPadlock extends Padlock<Offset> {
 
 class FindXPadlockDialog extends PadlockAlertDialog<FindXPadlock> {
   const FindXPadlockDialog({
-    Key? key,
-    required FindXPadlock padlock,
-  }) : super(
-          key: key,
-          padlock: padlock,
-        );
+    super.key,
+    required super.padlock,
+    required super.escapeGame,
+  });
 
   @override
   State<StatefulWidget> createState() => _FindXPadlockDialogState();
 
-  static FindXPadlockDialog builder(BuildContext context, EscapeGame escapeGame, Padlock padlock) => FindXPadlockDialog(padlock: padlock as FindXPadlock);
+  static FindXPadlockDialog builder(BuildContext context, EscapeGame escapeGame, Padlock padlock) => FindXPadlockDialog(
+        padlock: padlock as FindXPadlock,
+        escapeGame: escapeGame,
+      );
 }
 
 class _FindXPadlockDialogState extends PadlockAlertDialogState<FindXPadlockDialog> {
@@ -84,6 +85,6 @@ class _FindXPadlockDialogState extends PadlockAlertDialogState<FindXPadlockDialo
 
   @override
   List<Widget> buildActions(BuildContext context) => [
-    const EscapeGameAlertDialogCloseButton(),
-  ];
+        const EscapeGameAlertDialogCloseButton(),
+      ];
 }

@@ -284,7 +284,7 @@ class AbandonedLibraryRoom extends Room {
                   </p>
                   <p>
                     Le calcul ci-dessous (qui est très long, d'où l'utilisation de <q>...</q>)
-                    donne le même résultat quel que soit les nombres qui remplacent les lettres de l'alphabet.
+                    donne le même résultat quels que soient les nombres qui remplacent les lettres de l'alphabet.
                   </p>
                   <p>
                     (<em>x</em> - <em>a</em>) × (<em>x</em> - <em>b</em>) × (<em>x</em> - <em>c</em>) × ... × (<em>x</em> - <em>y</em>) × (<em>x</em> - <em>z</em>) = <em>?</em>

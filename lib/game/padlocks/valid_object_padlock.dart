@@ -25,6 +25,7 @@ class ValidObjectPadlockDialog extends PadlockAlertDialog<ValidObjectPadlock> {
     super.key,
     required super.padlock,
     required this.inventory,
+    required super.escapeGame,
   });
 
   @override
@@ -32,6 +33,7 @@ class ValidObjectPadlockDialog extends PadlockAlertDialog<ValidObjectPadlock> {
 
   static ValidObjectPadlockDialog builder(BuildContext context, EscapeGame escapeGame, Padlock padlock) => ValidObjectPadlockDialog(
         padlock: padlock as ValidObjectPadlock,
+        escapeGame: escapeGame,
         inventory: escapeGame.inventory,
       );
 }
@@ -75,6 +77,6 @@ class _ValidObjectPadlockDialogState extends PadlockAlertDialogState<ValidObject
 
   @override
   List<Widget> buildActions(BuildContext context) => [
-    const EscapeGameAlertDialogCloseButton(),
-  ];
+        const EscapeGameAlertDialogCloseButton(),
+      ];
 }

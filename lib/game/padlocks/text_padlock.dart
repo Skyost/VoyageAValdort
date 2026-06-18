@@ -22,12 +22,16 @@ class TextPadlockDialog extends PadlockAlertDialog<TextPadlock> {
   const TextPadlockDialog({
     super.key,
     required super.padlock,
+    required super.escapeGame,
   });
 
   @override
   State<StatefulWidget> createState() => _TextPadlockDialogState();
 
-  static TextPadlockDialog builder(BuildContext context, EscapeGame escapeGame, Padlock padlock) => TextPadlockDialog(padlock: padlock as TextPadlock);
+  static TextPadlockDialog builder(BuildContext context, EscapeGame escapeGame, Padlock padlock) => TextPadlockDialog(
+        padlock: padlock as TextPadlock,
+        escapeGame: escapeGame,
+      );
 }
 
 class _TextPadlockDialogState extends PadlockAlertDialogState<TextPadlockDialog> {

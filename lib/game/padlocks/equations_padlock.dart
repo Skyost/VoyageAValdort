@@ -28,7 +28,6 @@ class EquationsPadlock extends ListEqualPadlock<int> {
     </p>
     ''',
     LinkedHashMap<String, int>? answers,
-    super.hint = const PadlockHint(title: 'Indice', minimumTriesBeforeShowing: 3, text: 'C = 6'),
   })  : answers = answers ??
             LinkedHashMap<String, int>.of({
               'A': 2,
@@ -41,19 +40,32 @@ class EquationsPadlock extends ListEqualPadlock<int> {
           unlockMessage: equations,
           validList: answers?.values.toList() ?? [2, 3, 6, 8],
           failedToUnlockMessage: 'Mince, la porte ne se déverrouille pas...',
+          hintBuilder: _hintBuilder,
         );
+
+  /// The hint builder.
+  static PadlockHint? _hintBuilder(EscapeGame game, Padlock padlock, int tryCount) => tryCount >= 3
+      ? const PadlockHint(
+          title: 'Indice',
+          text: 'C = 6',
+        )
+      : null;
 }
 
 class EquationsPadlockDialog extends PadlockAlertDialog<EquationsPadlock> {
   const EquationsPadlockDialog({
     super.key,
+    required super.escapeGame,
     required super.padlock,
   });
 
   @override
   State<StatefulWidget> createState() => _EquationsPadlockDialogState();
 
-  static EquationsPadlockDialog builder(BuildContext context, EscapeGame escapeGame, Padlock padlock) => EquationsPadlockDialog(padlock: padlock as EquationsPadlock);
+  static EquationsPadlockDialog builder(BuildContext context, EscapeGame escapeGame, Padlock padlock) => EquationsPadlockDialog(
+        padlock: padlock as EquationsPadlock,
+        escapeGame: escapeGame,
+      );
 }
 
 class _EquationsPadlockDialogState extends PadlockAlertDialogState<EquationsPadlockDialog> {
