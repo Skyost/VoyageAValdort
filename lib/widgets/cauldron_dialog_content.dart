@@ -1,8 +1,8 @@
 import 'package:escape_game_kit/escape_game_kit.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:voyage_a_cendlard/game/objects/champinum_enigma.dart';
 import 'package:voyage_a_cendlard/game/objects/enchanted_spices.dart';
 import 'package:voyage_a_cendlard/game/objects/happiness_mirror.dart';
@@ -73,8 +73,8 @@ class _CauldronDialogContentState extends State<CauldronDialogContent> {
                 Padding(
                   padding: const EdgeInsets.only(bottom: 2),
                   child: DragTarget<Ingredient>(
-                    onAccept: (ingredient) {
-                      setState(() => recipe.add(ingredient));
+                    onAcceptWithDetails: (details) {
+                      setState(() => recipe.add(details.data));
                     },
                     builder: (context, candidateData, rejectedData) => Opacity(
                       opacity: candidateData.isNotEmpty ? 0.5 : 1,

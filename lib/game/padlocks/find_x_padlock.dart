@@ -1,5 +1,5 @@
 import 'package:escape_game_kit/escape_game_kit.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 class FindXPadlock extends Padlock<Offset> {
@@ -7,8 +7,8 @@ class FindXPadlock extends Padlock<Offset> {
   final Offset xOffset;
 
   FindXPadlock({
-    String? title = "WANTED !",
-    String? unlockMessage = '''
+    super.title = "WANTED !",
+    super.unlockMessage = '''
     <p>
       <em>Le professeur de mathématicus a protégé sa chambre par un sortilège d'énigme !</em>
     </p>
@@ -16,14 +16,10 @@ class FindXPadlock extends Padlock<Offset> {
     <p>Le triangle <em>ABC</em> ci-dessous est un triangle rectangle en <em>A</em> tel que <em>AB = 3</em> et <em>AC = 2</em>.</p>
     <p><strong>Trouver <em>x</em>.</strong></p>
     ''',
-    String? failedToUnlockMessage = "Mince, ce n'est pas la bonne réponse !",
+    super.failedToUnlockMessage = "Mince, ce n'est pas la bonne réponse !",
     this.asset = 'assets/padlocks/find-x.svg',
     this.xOffset = const Offset(120, 60),
-  }) : super(
-          title: title,
-          unlockMessage: unlockMessage,
-          failedToUnlockMessage: failedToUnlockMessage,
-        );
+  });
 
   @override
   bool tryUnlock(Offset code) {

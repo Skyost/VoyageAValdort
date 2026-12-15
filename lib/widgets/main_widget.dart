@@ -1,7 +1,6 @@
 import 'package:animate_do/animate_do.dart';
 import 'package:escape_game_kit/escape_game_kit.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:voyage_a_cendlard/widgets/title_screen.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
@@ -20,14 +19,13 @@ class MainWidget extends StatelessWidget {
         title: 'Voyage à Cendlard',
         theme: ThemeData(
           primarySwatch: Colors.deepPurple,
-          scrollbarTheme: ScrollbarThemeData(thumbVisibility: MaterialStateProperty.all(true)),
+          scrollbarTheme: ScrollbarThemeData(thumbVisibility: const WidgetStatePropertyAll(true)),
         ),
         locale: const Locale('fr'),
-        localizationsDelegates: const [
-          GlobalMaterialLocalizations.delegate,
-          GlobalWidgetsLocalizations.delegate,
-          GlobalCupertinoLocalizations.delegate,
-        ],
+        localizationsDelegates: GlobalMaterialLocalizations.delegates,
+        // escape_game_kit still uses the SDK's Material theme and localizations.
+        // ignore: deprecated_member_use
+        builder: (context, child) => MaterialUiCompatibilityBridge(child: child!),
         supportedLocales: const [Locale('fr')],
         home: EscapeGameWidget(
           baseSize: const Size(985.05, 396.31),
@@ -39,7 +37,7 @@ class MainWidget extends StatelessWidget {
                 delay: const Duration(milliseconds: 3500),
                 child: ElevatedButton.icon(
                   style: ButtonStyle(
-                    padding: MaterialStateProperty.all(
+                    padding: WidgetStateProperty.all(
                       const EdgeInsets.symmetric(
                         horizontal: 50,
                         vertical: 15,
@@ -58,7 +56,7 @@ class MainWidget extends StatelessWidget {
             child: Container(
               alignment: Alignment.center,
               padding: const EdgeInsets.all(10),
-              color: Colors.black.withOpacity(0.78),
+              color: Colors.black.withValues(alpha: 0.78),
               child: FadeIn(
                 delay: const Duration(milliseconds: 2500),
                 duration: const Duration(milliseconds: 1000),

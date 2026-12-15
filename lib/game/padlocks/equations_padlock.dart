@@ -1,8 +1,8 @@
 import 'dart:collection';
 
 import 'package:escape_game_kit/escape_game_kit.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
+import 'package:material_ui/material_ui.dart';
 
 class EquationsPadlock extends ListEqualPadlock<int> {
   LinkedHashMap<String, int> answers;
@@ -84,21 +84,24 @@ class _EquationsPadlockDialogState extends PadlockAlertDialogState<EquationsPadl
         for (MapEntry<String, int> entry in widget.padlock.answers.entries)
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 5),
-            child: TextField(
-              controller: controllers[entry.key],
-              keyboardType: TextInputType.number,
-              maxLength: entry.value.toString().length,
-              decoration: InputDecoration(
-                counterText: '',
-                prefixIcon: HtmlWidget(
-                  '<em>${entry.key}</em> =&nbsp;',
-                  textStyle: const TextStyle(fontSize: 20),
+            child: Material(
+              type: MaterialType.transparency,
+              child: TextField(
+                controller: controllers[entry.key],
+                keyboardType: TextInputType.number,
+                maxLength: entry.value.toString().length,
+                decoration: InputDecoration(
+                  counterText: '',
+                  prefixIcon: HtmlWidget(
+                    '<em>${entry.key}</em> =&nbsp;',
+                    textStyle: const TextStyle(fontSize: 20),
+                  ),
+                  isDense: true,
+                  prefixIconConstraints: const BoxConstraints(minWidth: 0, minHeight: 0),
                 ),
-                isDense: true,
-                prefixIconConstraints: const BoxConstraints(minWidth: 0, minHeight: 0),
+                style: const TextStyle(fontSize: 20),
+                onSubmitted: (value) => tryUnlock(),
               ),
-              style: const TextStyle(fontSize: 20),
-              onSubmitted: (value) => tryUnlock(),
             ),
           ),
       ];

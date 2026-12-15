@@ -1,5 +1,5 @@
 import 'package:escape_game_kit/escape_game_kit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TextPadlock extends ObjectEqualPadlock<String> {
   final String codePromptText;
@@ -39,15 +39,18 @@ class _TextPadlockDialogState extends PadlockAlertDialogState<TextPadlockDialog>
 
   @override
   List<Widget> buildBody(BuildContext context) => [
-        TextField(
-          controller: controller,
-          style: const TextStyle(fontSize: 20),
-          decoration: InputDecoration(
-            labelText: widget.padlock.codePromptText,
-            icon: const Icon(Icons.key),
+        Material(
+          type: MaterialType.transparency,
+          child: TextField(
+            controller: controller,
+            style: const TextStyle(fontSize: 20),
+            decoration: InputDecoration(
+              labelText: widget.padlock.codePromptText,
+              icon: const Icon(Icons.key),
+            ),
+            onSubmitted: (value) => tryUnlock(),
+            autofocus: true,
           ),
-          onSubmitted: (value) => tryUnlock(),
-          autofocus: true,
         ),
       ];
 
