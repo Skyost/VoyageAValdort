@@ -76,32 +76,32 @@ class PrincipalOfficeRoom extends Room {
                             TextSpan(text: "2"),
                             TextSpan(
                               text: "3",
-                              style: TextStyle(color: Colors.white),
+                              style: TextStyle(color: Color(0xffece5f0)),
                             ),
                             TextSpan(text: " jui"),
                             TextSpan(
                               text: "llet : n",
-                              style: TextStyle(color: Colors.white),
+                              style: TextStyle(color: Color(0xffece5f0)),
                             ),
                             TextSpan(text: "e pa"),
                             TextSpan(
                               text: "s o",
-                              style: TextStyle(color: Colors.white),
+                              style: TextStyle(color: Color(0xffece5f0)),
                             ),
                             TextSpan(text: "ublier l'an"),
                             TextSpan(
                               text: "niversai",
-                              style: TextStyle(color: Colors.white),
+                              style: TextStyle(color: Color(0xffece5f0)),
                             ),
                             TextSpan(text: "re d"),
                             TextSpan(
                               text: "e mon",
-                              style: TextStyle(color: Colors.white),
+                              style: TextStyle(color: Color(0xffece5f0)),
                             ),
                             TextSpan(text: " frèr"),
                             TextSpan(
                               text: "e.",
-                              style: TextStyle(color: Colors.white),
+                              style: TextStyle(color: Color(0xffece5f0)),
                             )
                           ]),
                         ),
