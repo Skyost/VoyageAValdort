@@ -1,11 +1,11 @@
 {
-    "name": "Voyage à Cendlard",
-    "short_name": "Voyage à Cendlard",
+    "name": "Voyage à Valdort",
+    "short_name": "Voyage à Valdort",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#673AB7",
     "theme_color": "#673AB7",
-    "description": "Voyage à Cendlard.",
+    "description": "Voyage à Valdort.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

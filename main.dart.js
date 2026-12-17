@@ -24835,8 +24835,8 @@ arl(a,b){var s=A.bgl(a),r=A.bC(a,B.bU)
 r=r==null?null:r.b
 if(r==null)r=1
 return new A.HL(s,r,A.zJ(a),A.cP(a),b,A.b8())},
-baz(a,b,c){var s=null
-return new A.zn(A.bzG(s,s,new A.xZ(a,s,s),!1),s,s,c,b,s,s,!1,s)},
+baz(a,b,c,d){var s=null
+return new A.zn(A.bzG(s,s,new A.xZ(a,s,s),!1),s,s,d,b,s,c,!1,s)},
 zn:function zn(a,b,c,d,e,f,g,h,i){var _=this
 _.c=a
 _.e=b
@@ -64606,7 +64606,7 @@ if(o==null)return new A.cU(p.d,p.e,null,null)
 s=B.d.hh(o,".svg")
 r=p.d
 q=p.e
-return s?A.rC(o,q,r):A.baz(o,q,r)}}
+return s?A.rC(o,q,r):A.baz(o,q,null,r)}}
 A.avx.prototype={}
 A.ag8.prototype={}
 A.aw0.prototype={
@@ -135121,18 +135121,18 @@ A.as5.prototype={
 $1(a){return B.ZD},
 $S:2}
 A.arU.prototype={
-$1(a){a.iw(B.a8s)
+$1(a){a.iw(B.a8t)
 return B.bw},
 $S:22}
 A.arV.prototype={
 $1(a){return B.ZC},
 $S:2}
 A.arW.prototype={
-$1(a){a.iw(B.a8o)
+$1(a){a.iw(B.a8p)
 return B.bw},
 $S:22}
 A.arX.prototype={
-$1(a){a.iw(B.a8w)
+$1(a){a.iw(B.a8x)
 return B.bw},
 $S:22}
 A.arY.prototype={
@@ -135185,11 +135185,11 @@ A.asc.prototype={
 $1(a){return B.Zr},
 $S:2}
 A.asd.prototype={
-$1(a){a.iw(B.a8p)
+$1(a){a.iw(B.a8q)
 return B.bw},
 $S:22}
 A.ase.prototype={
-$1(a){a.iw(B.a8u)
+$1(a){a.iw(B.a8v)
 return B.bw},
 $S:22}
 A.asf.prototype={
@@ -135197,7 +135197,7 @@ $1(a){return B.jm},
 $S:2}
 A.V0.prototype={}
 A.atS.prototype={
-$1(a){a.iw(B.a8A)
+$1(a){a.iw(B.a8o)
 return B.Zc},
 $S:734}
 A.atJ.prototype={
@@ -135288,7 +135288,7 @@ A.aAb.prototype={
 $1(a){return B.wn},
 $S:2}
 A.aA0.prototype={
-$1(a){a.iw(B.a8t)
+$1(a){a.iw(B.a8u)
 return B.bw},
 $S:22}
 A.aA1.prototype={
@@ -135296,7 +135296,7 @@ $1(a){a.iw(B.a8m)
 return B.bw},
 $S:22}
 A.aA2.prototype={
-$1(a){a.iw(B.a8r)
+$1(a){a.iw(B.a8s)
 return B.bw},
 $S:22}
 A.aA3.prototype={
@@ -135313,7 +135313,7 @@ A.aDa.prototype={
 $1(a){return B.wk},
 $S:2}
 A.aDe.prototype={
-$1(a){if(!a.a.aIP("teachers-rooms-key")){a.iw(B.a8q)
+$1(a){if(!a.a.aIP("teachers-rooms-key")){a.iw(B.a8r)
 return B.Zd}return B.bw},
 $S:22}
 A.aDf.prototype={
@@ -135325,7 +135325,7 @@ $S:2}
 A.aDh.prototype={
 $1(a){var s,r="trapdoor"
 if(a.v4("lobby").xW(r)!=null)return B.bw
-a.iw(B.a8v)
+a.iw(B.a8w)
 s=a.v4("lobby")
 s.toString
 s.a51(A.iu(r,new A.aD7(),A.aX(),null,B.aaZ,"abandoned-library"))
@@ -135368,7 +135368,7 @@ $1(a){a.iw(new A.ex("Un code sympathique",A.is(B.ajH,B.aR,B.aB,B.cV,null),t.Mn))
 return B.bw},
 $S:22}
 A.aIx.prototype={
-$1(a){a.iw(B.a8z)
+$1(a){a.iw(B.a8A)
 return B.bw},
 $S:22}
 A.aIy.prototype={
@@ -135410,11 +135410,11 @@ A.aNI.prototype={
 $1(a){return B.Zm},
 $S:2}
 A.aNJ.prototype={
-$1(a){a.iw(B.a8x)
+$1(a){a.iw(B.a8y)
 return B.bw},
 $S:22}
 A.aNK.prototype={
-$1(a){a.iw(B.a8y)
+$1(a){a.iw(B.a8z)
 return B.bw},
 $S:22}
 A.aNL.prototype={
@@ -135529,7 +135529,7 @@ q.toString
 return A.ez(A.aQH(A.rC(q,this.d,s),r.b),B.dv,s,s,s,s)}}
 A.a2W.prototype={
 N(a){var s=null
-return new A.IK($.bs6(),new A.GU(this.c,B.b3e,B.k,new A.aDB(),new A.aDC(),s),new A.aDD(),"Voyage \xe0 Cendlard",A.BB(s,s,B.aTK,new A.AR(B.b7f,s,s,s,s,s,s,s,s,s,s),s),B.FG,B.aiu,B.ah1,s)}}
+return new A.IK($.bs6(),new A.GU(this.c,B.b3e,B.k,new A.aDB(),new A.aDC(),s),new A.aDD(),"Voyage \xe0 Valdort",A.BB(s,s,B.aTK,new A.AR(B.b7f,s,s,s,s,s,s,s,s,s,s),s),B.FG,B.aiu,B.ah1,s)}}
 A.aDD.prototype={
 $2(a,b){b.toString
 return new A.zT(b,null)},
@@ -135546,8 +135546,8 @@ A.lo.prototype={
 N(a){var s=null
 return A.is(A.d([new A.bV(B.a7X,A.rC(this.c,100,s),s),A.a1r('<div align="center">'+this.f+"</div>",s,B.l8)],t.p),B.aR,B.aB,B.ce,s)}}
 A.wL.prototype={
-N(a){var s=null,r=A.d([A.bag(!0,A.baz("assets/backgrounds/titlescreen.png",s,s),s,B.R,B.R,!1)],t.p)
-if(this.c)r.push(A.vS(s,A.ba9(!0,A.i0(s,A.baz("assets/titlescreen-text.png",s,404),B.at,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new A.aQE(a),s,s,s,s,s,s),s,B.y7,B.mh,!1),s,s,s,s,30,s))
+N(a){var s=null,r=A.d([A.bag(!0,A.baz("assets/backgrounds/titlescreen.png",s,s,s),s,B.R,B.R,!1)],t.p)
+if(this.c)r.push(A.vS(s,A.ba9(!0,A.i0(s,A.baz("assets/titlescreen-text.png",s,"Voyage \xe0 Valdort",404),B.at,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,new A.aQE(a),s,s,s,s,s,s),s,B.y7,B.mh,!1),s,s,s,s,30,s))
 r.push(this.d)
 return A.ja(B.T,r,B.a3,B.d2)}}
 A.aQE.prototype={
@@ -140501,24 +140501,24 @@ B.aU8=new A.lo("assets/objects/forest-cards.svg","Vous avez ramass\xe9 des <stro
 B.a8m=new A.ex("Objet trouv\xe9 !",B.aU8,t.Mn)
 B.aUd=new A.lo("assets/objects/hericorne-claw.svg","Vous avez trouv\xe9 une <strong>Griffe de H\xe9ricorne</strong> !<br>Cet animal mystique ne se montre qu'aux plus t\xe9m\xe9raires.",null)
 B.a8n=new A.ex("Objet trouv\xe9 !",B.aUd,t.Mn)
-B.a8o=new A.ex("Des carr\xe9s et encore des carr\xe9s",'                  <p>\n                    <em>Il y a un dessin sur le coin de cette table.</em>\n                  </p>\n                  <p>~</p>\n                  <img src="asset:assets/padlocks/squares-1.svg" width="300">\n                  ',t.Mn)
-B.a8p=new A.ex("Livre de recettes",'                  <h2>Antidote d\'orage</h2>\n                  <p>\n                    Utilis\xe9 la nuit, cet antidote gu\xe9rit des br\xfblures caus\xe9es par la foudre.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/champinum-enigma.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/healing-potion.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/medusa.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/purple-crystals.svg" height="72">\n                  <h2>Bouillon d\'illusions</h2>\n                  <p>\n                    Gare \xe0 celui qui humera ce bouillon : il sera sit\xf4t victime d\'illusions et d\'hallucinations.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/enchanted-spices.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/forest-cards.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/voeilette.svg" height="72">\n                  <h2>\xc9lixir de gu\xe9rison</h2>\n                  <p>\n                    Cet \xe9lixir, une fois consum\xe9, permet la gu\xe9rison de tous types de blessures physiques.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/healing-potion.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/happiness-mirror.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/hericorne-claw.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/medusa.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/purple-crystals.svg" height="72">\n                  <h2>Fiole de col\xe8re</h2>\n                  <p>\n                    Le contenu de cette fiole rend son consommateur imm\xe9diatement fou de rage.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/champinum-enigma.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/hericorne-claw.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/scaribo.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/voeilette.svg" height="72">\n                  <h2>M\xe9lange de d\xe9mence</h2>\n                  <p>\n                    Un m\xe9lange sugg\xe9r\xe9 par les d\xe9mons eux-m\xeames, dont la seule vision provoque des troubles schizophr\xe9niques.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/champinum-enigma.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/medusa.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/purple-crystals.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/voeilette.svg" height="72">\n                  <h2>Philtre d\'amour</h2>\n                  <p>\n                    Fabriqu\xe9 \xe0 l\'aide de plantes magiques, ce philtre permet de faire tomber amoureuses deux personnes qui le boivent.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/enchanted-spices.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/forest-cards.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/healing-potion.svg" height="72">\n                  <h2>Potion de sommeil</h2>\n                  <p>\n                    La simple odeur de cette potion permet de faire tomber instantan\xe9ment son consommateur dans un profond sommeil d\'une dur\xe9e de plusieurs jours.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/champinum-enigma.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/enchanted-spices.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/happiness-mirror.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/hericorne-claw.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/scaribo.svg" height="72">\n                  <h2>Tonique de silence</h2>\n                  <p>\n                    Malheur \xe0 celui qui ingurgitera ce tonique : il verra sa m\xe2choire compl\xe8tement paralys\xe9e pendant trois mois.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/enchanted-spices.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/happiness-mirror.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/medusa.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/purple-crystals.svg" height="72">\n                  ',t.Mn)
-B.a8q=new A.ex("Porte ferm\xe9e \xe0 cl\xe9","<em>Mince, la porte du couloir menant aux chambres des professeurs est ferm\xe9e \xe0 cl\xe9.</em>",t.Mn)
+B.a8o=new A.ex(null,"<h1>\ud83e\ude84 Bienvenue !</h1>\n                <p>\n                  <em>\n                    Vous \xeates \xe9l\xe8ve \xe0 l'\xe9cole Valdort, un \xe9tablissement magique peupl\xe9 de jeunes apprentis sorciers.\n                    <br>Vous vous \xeates r\xe9veill\xe9 en pleine nuit car, demain, vous avez interrogation de math\xe9maticus,\n                    la mati\xe8re tant redout\xe9e par les \xe9l\xe8ves de Valdort... Et vous n'avez pas du tout r\xe9vis\xe9 !\n                  </em>\n                </p>\n                <p>~</p>\n                <p>\n                  <em>\n                    Votre objectif est de trouver un moyen d'\xe9chapper \xe0 cette interrogation.<br>\n                    <strong>Attention</strong>. Certaines portes sont ferm\xe9es pour \xe9viter que les \xe9l\xe8ves ne s'introduisent n'importe o\xf9 la nuit !\n                  </em>\n               </p>",t.Mn)
+B.a8p=new A.ex("Des carr\xe9s et encore des carr\xe9s",'                  <p>\n                    <em>Il y a un dessin sur le coin de cette table.</em>\n                  </p>\n                  <p>~</p>\n                  <img src="asset:assets/padlocks/squares-1.svg" width="300">\n                  ',t.Mn)
+B.a8q=new A.ex("Livre de recettes",'                  <h2>Antidote d\'orage</h2>\n                  <p>\n                    Utilis\xe9 la nuit, cet antidote gu\xe9rit des br\xfblures caus\xe9es par la foudre.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/champinum-enigma.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/healing-potion.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/medusa.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/purple-crystals.svg" height="72">\n                  <h2>Bouillon d\'illusions</h2>\n                  <p>\n                    Gare \xe0 celui qui humera ce bouillon : il sera sit\xf4t victime d\'illusions et d\'hallucinations.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/enchanted-spices.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/forest-cards.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/voeilette.svg" height="72">\n                  <h2>\xc9lixir de gu\xe9rison</h2>\n                  <p>\n                    Cet \xe9lixir, une fois consum\xe9, permet la gu\xe9rison de tous types de blessures physiques.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/healing-potion.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/happiness-mirror.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/hericorne-claw.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/medusa.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/purple-crystals.svg" height="72">\n                  <h2>Fiole de col\xe8re</h2>\n                  <p>\n                    Le contenu de cette fiole rend son consommateur imm\xe9diatement fou de rage.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/champinum-enigma.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/hericorne-claw.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/scaribo.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/voeilette.svg" height="72">\n                  <h2>M\xe9lange de d\xe9mence</h2>\n                  <p>\n                    Un m\xe9lange sugg\xe9r\xe9 par les d\xe9mons eux-m\xeames, dont la seule vision provoque des troubles schizophr\xe9niques.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/champinum-enigma.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/medusa.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/purple-crystals.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/voeilette.svg" height="72">\n                  <h2>Philtre d\'amour</h2>\n                  <p>\n                    Fabriqu\xe9 \xe0 l\'aide de plantes magiques, ce philtre permet de faire tomber amoureuses deux personnes qui le boivent.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/enchanted-spices.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/forest-cards.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/healing-potion.svg" height="72">\n                  <h2>Potion de sommeil</h2>\n                  <p>\n                    La simple odeur de cette potion permet de faire tomber instantan\xe9ment son consommateur dans un profond sommeil d\'une dur\xe9e de plusieurs jours.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/champinum-enigma.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/enchanted-spices.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/happiness-mirror.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/hericorne-claw.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/scaribo.svg" height="72">\n                  <h2>Tonique de silence</h2>\n                  <p>\n                    Malheur \xe0 celui qui ingurgitera ce tonique : il verra sa m\xe2choire compl\xe8tement paralys\xe9e pendant trois mois.\n                  </p>\n                  <p>\n                    <strong>~ Ingr\xe9dients ~</strong>\n                  </p>\n                  <img src="asset:assets/objects/enchanted-spices.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/happiness-mirror.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/medusa.svg" height="72">\n                  &nbsp;<img src="asset:assets/objects/purple-crystals.svg" height="72">\n                  ',t.Mn)
+B.a8r=new A.ex("Porte ferm\xe9e \xe0 cl\xe9","<em>Mince, la porte du couloir menant aux chambres des professeurs est ferm\xe9e \xe0 cl\xe9.</em>",t.Mn)
 B.aU9=new A.lo("assets/objects/champinum-enigma.svg","Vous avez ramass\xe9 le <strong>Champinum Enigma</strong> !<br>Ce champignon ne pousse que dans les for\xeats mystiques du nord du continent.",null)
-B.a8r=new A.ex("Objet trouv\xe9 !",B.aU9,t.Mn)
-B.a8s=new A.ex("Message","                    <p>\n                      <em>Il y a un message !</em>\n                    </p>\n                    <p>~</p>\n                    <p><strong>DANGER !</strong></p>\n                    <p>\n                      Cette salle de classe a \xe9t\xe9 abandonn\xe9e \xe0 la suite d'exp\xe9riences de magies malencontreuses.\n                      Y entrer repr\xe9sente un danger de mort.\n                    </p>\n                    ",t.Mn)
+B.a8s=new A.ex("Objet trouv\xe9 !",B.aU9,t.Mn)
+B.a8t=new A.ex("Message","                    <p>\n                      <em>Il y a un message !</em>\n                    </p>\n                    <p>~</p>\n                    <p><strong>DANGER !</strong></p>\n                    <p>\n                      Cette salle de classe a \xe9t\xe9 abandonn\xe9e \xe0 la suite d'exp\xe9riences de magies malencontreuses.\n                      Y entrer repr\xe9sente un danger de mort.\n                    </p>\n                    ",t.Mn)
 B.aUb=new A.lo("assets/objects/scaribo.svg","Vous avez ramass\xe9 un <strong>Scaribo</strong> !<br>Cet \xe9trange scarab\xe9e est connu depuis l'\xc9gypte antique.",null)
-B.a8t=new A.ex("Objet trouv\xe9 !",B.aUb,t.Mn)
-B.a8u=new A.ex("Un bien long calcul","                  <p>\n                    De tout temps, le bureau du principal a \xe9t\xe9 prot\xe9g\xe9 par un cadenas permettant de refouler les \xe9l\xe8ves\n                    un peu trop t\xe9m\xe9raires pour s'y aventurer en sa non-pr\xe9sence.\n                    Afin de prot\xe9ger ce secret, je vais vous le donner sous forme d'\xe9nigme.\n                  </p>\n                  <p>\n                    Le calcul ci-dessous (qui est tr\xe8s long, d'o\xf9 l'utilisation de <q>...</q>)\n                    donne le m\xeame r\xe9sultat quels que soient les nombres qui remplacent les lettres de l'alphabet.\n                  </p>\n                  <p>\n                    (<em>x</em> - <em>a</em>) \xd7 (<em>x</em> - <em>b</em>) \xd7 (<em>x</em> - <em>c</em>) \xd7 ... \xd7 (<em>x</em> - <em>y</em>) \xd7 (<em>x</em> - <em>z</em>) = <em>?</em>\n                  </p>\n                  <p>\n                    <strong>Saurez-vous trouver le r\xe9sultat ?</strong>\n                  </p>\n                  ",t.Mn)
-B.a8v=new A.ex("Message","<em>Tiens, un interrupteur !</em>",t.Mn)
+B.a8u=new A.ex("Objet trouv\xe9 !",B.aUb,t.Mn)
+B.a8v=new A.ex("Un bien long calcul","                  <p>\n                    De tout temps, le bureau du principal a \xe9t\xe9 prot\xe9g\xe9 par un cadenas permettant de refouler les \xe9l\xe8ves\n                    un peu trop t\xe9m\xe9raires pour s'y aventurer en sa non-pr\xe9sence.\n                    Afin de prot\xe9ger ce secret, je vais vous le donner sous forme d'\xe9nigme.\n                  </p>\n                  <p>\n                    Le calcul ci-dessous (qui est tr\xe8s long, d'o\xf9 l'utilisation de <q>...</q>)\n                    donne le m\xeame r\xe9sultat quels que soient les nombres qui remplacent les lettres de l'alphabet.\n                  </p>\n                  <p>\n                    (<em>x</em> - <em>a</em>) \xd7 (<em>x</em> - <em>b</em>) \xd7 (<em>x</em> - <em>c</em>) \xd7 ... \xd7 (<em>x</em> - <em>y</em>) \xd7 (<em>x</em> - <em>z</em>) = <em>?</em>\n                  </p>\n                  <p>\n                    <strong>Saurez-vous trouver le r\xe9sultat ?</strong>\n                  </p>\n                  ",t.Mn)
+B.a8w=new A.ex("Message","<em>Tiens, un interrupteur !</em>",t.Mn)
 B.aUa=new A.lo("assets/objects/happiness-mirror.svg","Vous avez trouv\xe9 un <strong>Miroir de Bonheur</strong> !<br>Se regarder dans ce miroir apporte une v\xe9ritable sensation de plaisir et de f\xe9licit\xe9.",null)
-B.a8w=new A.ex("Objet trouv\xe9 !",B.aUa,t.Mn)
+B.a8x=new A.ex("Objet trouv\xe9 !",B.aUa,t.Mn)
 B.aUe=new A.lo("assets/objects/purple-crystals.svg","Vous avez trouv\xe9 des <strong>Cristaux pourpres</strong> !<br>En r\xe9alit\xe9, la couleur de ces cristaux varie en fonction de l'heure de la journ\xe9e.",null)
-B.a8x=new A.ex("Objet trouv\xe9 !",B.aUe,t.Mn)
+B.a8y=new A.ex("Objet trouv\xe9 !",B.aUe,t.Mn)
 B.aU7=new A.lo("assets/objects/enchanted-spices.svg","Vous avez trouv\xe9 des <strong>\xc9pices enchant\xe9es</strong> !<br>Ce sont des \xe9pices tr\xe8s rares qui servent dans la confection de nombreuses potions.",null)
-B.a8y=new A.ex("Objet trouv\xe9 !",B.aU7,t.Mn)
-B.a8z=new A.ex("Des points et des tirets",'                    <p>\n                      <em>Tiens, il y a des sortes d\'inscriptions sur ce pilier !</em>\n                    </p>\n                    <p>~</p>\n                    <p style="font-size: 32px;">\xb7\u2212\xb7\xb7&ensp;\xb7&emsp;\u2212\xb7\u2212\xb7&ensp;\u2212\u2212\u2212&ensp;\u2212\xb7\xb7&ensp;\xb7&emsp;\xb7&ensp;\xb7\xb7\xb7&ensp;\u2212&emsp;\u2212\u2212\u2212\u2212\u2212&ensp;\u2212\xb7\xb7\xb7\xb7&ensp;\xb7\u2212\u2212\u2212\u2212&ensp;\xb7\xb7\xb7\xb7\u2212</p>\n                    ',t.Mn)
-B.a8A=new A.ex(null,"<h1>\ud83e\ude84 Bienvenue !</h1>\n                <p>\n                  <em>\n                    Vous \xeates \xe9l\xe8ve \xe0 l'\xe9cole Cendlard, un \xe9tablissement magique peupl\xe9 de jeunes apprentis sorciers.\n                    <br>Vous vous \xeates r\xe9veill\xe9 en pleine nuit car, demain, vous avez interrogation de math\xe9maticus,\n                    la mati\xe8re tant redout\xe9e par les \xe9l\xe8ves de Cendlard... Et vous n'avez pas du tout r\xe9vis\xe9 !\n                  </em>\n                </p>\n                <p>~</p>\n                <p>\n                  <em>\n                    Votre objectif est de trouver un moyen d'\xe9chapper \xe0 cette interrogation.<br>\n                    <strong>Attention</strong>. Certaines portes sont ferm\xe9es pour \xe9viter que les \xe9l\xe8ves ne s'introduisent n'importe o\xf9 la nuit !\n                  </em>\n               </p>",t.Mn)
+B.a8z=new A.ex("Objet trouv\xe9 !",B.aU7,t.Mn)
+B.a8A=new A.ex("Des points et des tirets",'                    <p>\n                      <em>Tiens, il y a des sortes d\'inscriptions sur ce pilier !</em>\n                    </p>\n                    <p>~</p>\n                    <p style="font-size: 32px;">\xb7\u2212\xb7\xb7&ensp;\xb7&emsp;\u2212\xb7\u2212\xb7&ensp;\u2212\u2212\u2212&ensp;\u2212\xb7\xb7&ensp;\xb7&emsp;\xb7&ensp;\xb7\xb7\xb7&ensp;\u2212&emsp;\u2212\u2212\u2212\u2212\u2212&ensp;\u2212\xb7\xb7\xb7\xb7&ensp;\xb7\u2212\u2212\u2212\u2212&ensp;\xb7\xb7\xb7\xb7\u2212</p>\n                    ',t.Mn)
 B.aUc=new A.lo("assets/objects/teachers-rooms-key.svg","Vous avez trouv\xe9 un double de la cl\xe9 permettant d'ouvrir la <strong>porte du couloir menant aux chambres des professeurs</strong> !",null)
 B.a8B=new A.ex("Objet trouv\xe9 !",B.aUc,t.Mn)
 B.rl=new A.uq(!1,!1,!1,!1)
