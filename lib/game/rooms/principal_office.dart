@@ -1,11 +1,11 @@
 import 'package:escape_game_kit/escape_game_kit.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:voyage_a_cendlard/game/objects/teachers_rooms_key.dart';
-import 'package:voyage_a_cendlard/game/rooms/abandoned_classroom.dart';
-import 'package:voyage_a_cendlard/game/rooms/lobby.dart';
-import 'package:voyage_a_cendlard/game/rooms/storage.dart';
-import 'package:voyage_a_cendlard/widgets/object_found_dialog_content.dart';
+import 'package:voyage_a_valdort/game/objects/teachers_rooms_key.dart';
+import 'package:voyage_a_valdort/game/rooms/abandoned_classroom.dart';
+import 'package:voyage_a_valdort/game/rooms/lobby.dart';
+import 'package:voyage_a_valdort/game/rooms/storage.dart';
+import 'package:voyage_a_valdort/widgets/object_found_dialog_content.dart';
 
 class PrincipalOfficeRoom extends Room {
   static const String roomId = 'principal-office';

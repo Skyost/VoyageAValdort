@@ -1,7 +1,7 @@
 import 'package:animate_do/animate_do.dart';
 import 'package:escape_game_kit/escape_game_kit.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:voyage_a_cendlard/widgets/title_screen.dart';
+import 'package:voyage_a_valdort/widgets/title_screen.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
@@ -16,7 +16,7 @@ class MainWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) => MaterialApp(
         navigatorKey: navigatorKey,
-        title: 'Voyage à Cendlard',
+        title: TitleScreen.gameTitle,
         theme: ThemeData(
           primarySwatch: Colors.deepPurple,
           scrollbarTheme: ScrollbarThemeData(thumbVisibility: const WidgetStatePropertyAll(true)),

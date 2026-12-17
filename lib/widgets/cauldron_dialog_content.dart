@@ -3,13 +3,13 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:voyage_a_cendlard/game/objects/champinum_enigma.dart';
-import 'package:voyage_a_cendlard/game/objects/enchanted_spices.dart';
-import 'package:voyage_a_cendlard/game/objects/happiness_mirror.dart';
-import 'package:voyage_a_cendlard/game/objects/hericorne_claw.dart';
-import 'package:voyage_a_cendlard/game/objects/ingredient.dart';
-import 'package:voyage_a_cendlard/game/objects/scaribo.dart';
-import 'package:voyage_a_cendlard/game/objects/sleeping_potion.dart';
+import 'package:voyage_a_valdort/game/objects/champinum_enigma.dart';
+import 'package:voyage_a_valdort/game/objects/enchanted_spices.dart';
+import 'package:voyage_a_valdort/game/objects/happiness_mirror.dart';
+import 'package:voyage_a_valdort/game/objects/hericorne_claw.dart';
+import 'package:voyage_a_valdort/game/objects/ingredient.dart';
+import 'package:voyage_a_valdort/game/objects/scaribo.dart';
+import 'package:voyage_a_valdort/game/objects/sleeping_potion.dart';
 
 class CauldronDialogContent extends StatefulWidget {
   final Inventory inventory;

@@ -3,6 +3,8 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
 class TitleScreen extends StatelessWidget {
+  static const gameTitle = 'Voyage à Valdort';
+
   final bool showText;
   final Widget child;
 
@@ -40,6 +42,7 @@ class TitleScreen extends StatelessWidget {
                   },
                   child: Image.asset(
                     'assets/titlescreen-text.png',
+                    semanticLabel: gameTitle,
                     width: 404,
                   ),
                 ),
